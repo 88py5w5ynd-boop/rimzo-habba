@@ -1,5 +1,5 @@
 (function () {
-  var WA = "201006732194";
+  var WA = "201000000000";
 
   // كل حبة ليها رسالة فيها الوزن والسعر، فالصنف يوصلنا كامل من أول ضغطة.
   document.querySelectorAll(".js-wa-beans").forEach(function (a) {
