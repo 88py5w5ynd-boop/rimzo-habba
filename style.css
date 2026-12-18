@@ -226,3 +226,35 @@ a{color:inherit;text-decoration:none}
 .chip:focus-visible{outline:2px solid #B07B3C;outline-offset:2px}
 .opts__hint{margin:2px 0 0;font-size:12.5px;line-height:1.6;color:#6B5B49}
 .opts__hint.is-error{color:#A6382A;font-weight:700}
+
+/* الأسعار بالجنيه */
+.price-list b::after{content:" ج.م";font-size:.72em;font-weight:400;color:var(--muted);margin-inline-start:2px}
+
+/* ---------- موبايل ---------- */
+@media (max-width:759px){
+.hdr__in{flex-wrap:wrap;height:auto;padding-block:8px;row-gap:2px}
+.nav{display:flex;order:3;width:100%;gap:4px;overflow-x:auto;font-size:16px;margin:0;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-size:16px;min-height:44px;padding-inline:10px;white-space:nowrap;color:var(--ink)}
+.btn--sm{font-size:16px}
+.btn{font-size:16px}
+.hero__text .eyebrow{font-size:13px}
+.lead{font-size:16px}
+.facts__grid strong{font-size:16px}
+.facts__grid span{font-size:16px;line-height:1.6}
+.sec__head p{font-size:16px}
+.roast p{font-size:16px}
+.band figcaption{font-size:14px}
+.price-list li{font-size:16px}
+.menu__note{font-size:16px}
+.opts__label{font-size:15px}
+.opts__hint{font-size:16px}
+.opts label{font-size:16px}
+.opts select{font-size:16px;min-height:44px}
+.visit__addr{font-size:16px}
+.hours div{font-size:16px}
+.hours dt,.hours dd{font-size:16px}
+.note{font-size:16px}
+.foot__in{font-size:15px}
+}
