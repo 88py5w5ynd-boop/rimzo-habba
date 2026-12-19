@@ -1,5 +1,5 @@
 (function () {
-  var WA = "201000000000";
+  var WA = window.__RIMZO_WA || "201000000000"; /* __RIMZO_WA: من لوحة الإدارة */
   var picked = { roast: "", grind: "" };
   var hint = document.getElementById("opts-hint");
   var hintText = hint ? hint.textContent : "";
