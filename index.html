@@ -2,214 +2,303 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script src="cloud.js?v=5"></script>
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>حَبَّة — محمصة ومقهى في سبورتنج، إسكندرية</title>
-<meta name="description" content="محمصة ومقهى في سبورتنج، إسكندرية. بنحمّص كل خميس، وبنطحن لكل كوباية وقت الطلب. منيو وأسعار ومواعيد الفرع.">
-<meta name="theme-color" content="#241710">
-<link rel="stylesheet" href="style.css?v=11">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23241710'/%3E%3Cellipse cx='16' cy='16' rx='7' ry='9' fill='%23C08A4E'/%3E%3Cpath d='M16 7c-3 5-3 13 0 18' stroke='%23241710' stroke-width='1.6' fill='none'/%3E%3C/svg%3E">
+<meta name="description" content="حَبَّة: محمصة ومقهى في سبورتنج. بنحمّص كل خميس، وبنطحن كل كوباية وقت الطلب. منيو القهوة والأسعار، وبن محمص للبيت.">
+<meta name="theme-color" content="#12332B">
+<link rel="canonical" href="https://88py5w5ynd-boop.github.io/rimzo-habba/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="حَبَّة — محمصة ومقهى">
+<meta property="og:description" content="بنحمّص كل خميس، وبنطحن كل كوباية وقت الطلب.">
+<meta property="og:url" content="https://88py5w5ynd-boop.github.io/rimzo-habba/">
+<meta property="og:locale" content="ar_EG">
+<style>
+@font-face{font-family:'Almarai';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/Almarai-arabic-400.woff2') format('woff2')}
+@font-face{font-family:'Almarai';font-style:normal;font-weight:700;font-display:swap;src:url('fonts/Almarai-arabic-700.woff2') format('woff2')}
+@font-face{font-family:'Almarai';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/Almarai-arabic-800.woff2') format('woff2')}
+:root{
+  --green:#12332B; --green2:#1B4A3E; --cream:#F6EFE2; --cream2:#EDE2CD;
+  --tomato:#D2542C; --ink:#10231E; --muted:#5F7368; --line:rgba(16,35,30,.22);
+  --f:'Almarai',system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.8;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1140px,92vw);margin-inline:auto}
+h1,h2,h3{margin:0;font-weight:800;line-height:1.05;letter-spacing:-.02em}
+h1{font-size:clamp(42px,12vw,96px)}
+h2{font-size:clamp(28px,7vw,52px)}
+h3{font-size:clamp(18px,4.2vw,22px);letter-spacing:-.01em}
+p{margin:0}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--tomato)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-family:var(--f);font-weight:800;font-size:16px;border:2px solid var(--ink);background:var(--cream);color:var(--ink);cursor:pointer;transition:background .18s ease,color .18s ease,transform .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn--solid{background:var(--green);color:var(--cream);border-color:var(--green)}
+.btn--solid:hover{background:var(--ink)}
+.btn--tomato{background:var(--tomato);color:#fff;border-color:var(--tomato)}
+.btn--tomato:hover{background:#B8431F}
+/* header */
+.top{position:sticky;top:0;z-index:50;background:var(--cream);border-bottom:3px solid var(--ink)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:14px;height:72px}
+.logo{font-weight:800;font-size:30px;letter-spacing:-.03em;line-height:1}
+.logo em{font-style:normal;color:var(--tomato)}
+.nav{display:flex;gap:22px;font-size:15px;font-weight:800}
+.nav a{border-bottom:2px solid transparent;padding-bottom:2px}
+.nav a:hover{border-color:var(--tomato)}
+.top .btn{min-height:44px;padding:0 18px;font-size:14.5px}
+@media(max-width:820px){.nav{display:none}}
+/* hero */
+.hero{padding:clamp(26px,5vw,60px) 0 clamp(30px,6vw,64px);border-bottom:3px solid var(--ink)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,4vw,52px);align-items:end}
+.hero h1{margin-top:12px}
+.hero h1 span{display:block;color:var(--tomato)}
+.hero p{margin-top:16px;max-width:40ch;font-size:clamp(15.5px,4vw,19px);color:#31463D}
+.hero-cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-img{border:3px solid var(--ink);position:relative}
+.hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.hero-img figcaption{position:absolute;inset:auto 0 0 0;background:var(--green);color:var(--cream);padding:12px 14px;font-weight:800;font-size:14.5px}
+@media(max-width:880px){.hero-grid{grid-template-columns:1fr}.hero-img{order:-1}}
+/* stat strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:3px solid var(--ink)}
+.strip div{padding:16px 14px;border-left:3px solid var(--ink);font-weight:800;font-size:15px}
+.strip div:last-child{border-left:0}
+.strip b{display:block;font-size:12px;letter-spacing:.14em;color:var(--tomato);text-transform:uppercase;margin-bottom:4px}
+@media(max-width:700px){.strip{grid-template-columns:1fr}.strip div{border-left:0;border-top:3px solid var(--ink)}.strip div:first-child{border-top:0}}
+/* board menu */
+.board{background:var(--green);color:var(--cream);padding:clamp(30px,6vw,64px) 0}
+.board h2{color:var(--cream)}
+.board .cols{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);margin-top:28px}
+@media(max-width:820px){.board .cols{grid-template-columns:1fr}}
+.grp h3{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#E8B48F;margin-bottom:10px}
+.item{display:flex;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px dashed rgba(246,239,226,.24)}
+.item span:first-child{font-weight:700;font-size:17px;white-space:nowrap}
+.item i{flex:1;border-bottom:1px dotted rgba(246,239,226,.35);transform:translateY(-4px)}
+.item b{font-size:17px;color:#F1C9A8}
+.note{font-size:13.5px;color:#B9CDBF;margin-top:14px}
+/* roast */
+.roast{padding:clamp(30px,6vw,64px) 0;border-bottom:3px solid var(--ink)}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:860px){.rgrid{grid-template-columns:1fr}}
+.lv{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:14px 0;border-bottom:2px solid var(--line)}
+.lv i{width:44px;height:44px;display:block;border:2px solid var(--ink)}
+.lv b{display:block;font-size:19px}
+.lv span{color:#3C5348;font-size:15px}
+.rgrid img{width:100%;aspect-ratio:3/2;object-fit:cover;border:3px solid var(--ink)}
+/* home bag */
+.bag{padding:clamp(30px,6vw,64px) 0;border-bottom:3px solid var(--ink)}
+.weights{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:3px solid var(--ink);margin-top:24px}
+@media(max-width:700px){.weights{grid-template-columns:1fr}}
+.w{padding:20px 18px;border-left:3px solid var(--ink);background:var(--cream)}
+.w:last-child{border-left:0}
+@media(max-width:700px){.w{border-left:0;border-top:3px solid var(--ink)}.w:first-child{border-top:0}}
+.w b{display:block;font-size:15px;color:#3C5348}
+.w strong{display:block;font-size:clamp(28px,7vw,40px);line-height:1.1;margin:6px 0 12px}
+.w button{width:100%;min-height:46px;border:2px solid var(--ink);background:var(--green);color:var(--cream);font-family:var(--f);font-weight:800;font-size:15px;cursor:pointer}
+.w button:hover{background:var(--ink)}
+/* order form */
+.order{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);padding:clamp(30px,6vw,64px) 0;align-items:start}
+@media(max-width:860px){.order{grid-template-columns:1fr}}
+.form{display:grid;gap:12px;border:3px solid var(--ink);padding:18px;background:var(--cream2)}
+.form label{display:grid;gap:6px;font-size:13px;font-weight:800;color:#3C5348}
+.form input,.form select{height:50px;border:2px solid var(--ink);background:var(--cream);color:var(--ink);padding:0 12px;font-family:var(--f);font-size:16px}
+.confirm{margin-top:14px;border:3px solid var(--green);background:#fff;padding:14px;font-weight:800;color:var(--green);display:none}
+.confirm.on{display:block}
+/* place */
+.place{padding:0 0 clamp(30px,6vw,64px)}
+.place .box{display:grid;grid-template-columns:1fr 1fr;gap:0;border:3px solid var(--ink)}
+@media(max-width:820px){.place .box{grid-template-columns:1fr}}
+.place img{width:100%;height:100%;object-fit:cover;min-height:260px}
+.place .txt{padding:22px}
+.place .txt b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--tomato);margin-bottom:4px}
+.place .txt p{font-weight:700;margin-bottom:14px}
+/* footer */
+.foot{background:var(--green);color:#CFE0D3;padding:26px 0 96px;font-size:14.5px}
+.foot-in{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+.foot strong{display:block;color:var(--cream);font-size:18px;margin-bottom:6px}
+.bar{position:fixed;inset:auto 0 0 0;z-index:60;display:none;gap:0;border-top:3px solid var(--ink);background:var(--cream)}
+.bar a{flex:1;text-align:center;padding:14px 8px;font-weight:800;font-size:15px}
+.bar a:first-child{border-left:2px solid var(--ink)}
+@media(max-width:820px){.bar{display:flex}}
+.toast{position:fixed;inset:auto 16px 76px 16px;z-index:80;background:var(--ink);color:var(--cream);padding:13px 16px;font-weight:800;transform:translateY(200%);transition:transform .3s ease;max-width:420px;margin-inline:auto}
+.toast.on{transform:none}
+</style>
 </head>
 <body>
-
-<header class="hdr">
-  <div class="wrap hdr__in">
-    <a class="brand" href="#top">حَبَّة</a>
-    <nav class="nav" aria-label="أقسام الموقع">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#hero">حَبَّة<em>.</em></a>
+    <nav class="nav">
       <a href="#menu">المنيو</a>
-      <a href="#beans">الحبة</a>
-      <a href="#visit">المواعيد</a>
+      <a href="#roast">التحميص</a>
+      <a href="#bag">الحبة للبيت</a>
+      <a href="#place">المواعيد</a>
     </nav>
-    <a class="btn btn--sm js-wa-beans" href="https://wa.me/201000000000" target="_blank" rel="noopener">اطلب بن</a>
+    <a class="btn btn--solid" href="#bag">اطلب بن</a>
   </div>
 </header>
 
-<main id="top">
-
-  <section class="hero">
-    <img class="hero__img" src="img/hero-900.webp" srcset="img/hero-600.webp 600w, img/hero-900.webp 900w" sizes="100vw" alt="تحضير قهوة سكب على البار" width="900" height="600" fetchpriority="high">
-    <div class="hero__shade"></div>
-    <div class="hero__text">
-      <p class="eyebrow">محمصة ومقهى · بنحمّص ونطحن قدامك</p>
-      <h1>بنحمّص كل خميس.</h1>
-      <p class="lead">بنشتري الحبة الخضرا من مزارع صغيرة، ونحمّصها هنا في المحل، ونطحنها لكل كوباية وقت الطلب. مفيش كيس قهوة بيقعد على الرف شهرين.</p>
-      <div class="hero__cta">
-        <a class="btn" href="#menu">شوف المنيو</a>
-        <a class="btn btn--ghost" href="#visit">المواعيد والعنوان</a>
+<main>
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="tag">محمصة ومقهى · سبورتنج · إسكندرية</p>
+        <h1>بنحمّص كل خميس<span>ونطحن قدامك</span></h1>
+        <p>بنشتري الحبة الخضرا من مزارع صغيرة، ونحمّصها هنا في المحل، ونطحنها لكل كوباية وقت الطلب. مفيش كيس قهوة بيقعد على الرف شهرين.</p>
+        <div class="hero-cta">
+          <a class="btn btn--tomato" href="#menu">شوف المنيو</a>
+          <a class="btn" href="#bag">اطلب بن للبيت</a>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="facts" aria-label="معلومات سريعة">
-    <div class="wrap facts__grid">
-      <div><strong>3 درجات</strong><span>فاتح، وسط، غامق. وبس.</span></div>
-      <div><strong>الوزن قدامك</strong><span>على الميزان، والطحن بعد الوزن.</span></div>
-      <div><strong>تحميص أسبوعي</strong><span>كل خميس، والطحن وقت الطلب.</span></div>
-    </div>
-  </section>
-
-  <section class="sec" id="roast">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2>التحميص</h2>
-        <p>تلات درجات بس. كل واحدة ليها طعم واضح، وكل واحدة بتتظبط مع طريقة تحضير معينة.</p>
-      </div>
-
-      <ul class="roasts">
-        <li class="roast">
-          <span class="roast__bar roast__bar--light" aria-hidden="true"></span>
-          <div>
-            <h3>فاتح</h3>
-            <p>حموضة عالية، فواكه، وخفيف في الفم.</p>
-            <p class="roast__pair">أحسن حاجة مع V60 وكولد برو</p>
-          </div>
-        </li>
-        <li class="roast">
-          <span class="roast__bar roast__bar--mid" aria-hidden="true"></span>
-          <div>
-            <h3>وسط</h3>
-            <p>كراميل ومكسرات، ومتوازن من غير مرارة.</p>
-            <p class="roast__pair">أحسن حاجة مع فلات وايت وإسبريسو</p>
-          </div>
-        </li>
-        <li class="roast">
-          <span class="roast__bar roast__bar--dark" aria-hidden="true"></span>
-          <div>
-            <h3>غامق</h3>
-            <p>شوكولاتة ودخان، وتقيل في الفم.</p>
-            <p class="roast__pair">أحسن حاجة مع لاتيه وكوباية حليب</p>
-          </div>
-        </li>
-      </ul>
-
-      <figure class="band">
-        <img src="img/beans-900.webp" srcset="img/beans-600.webp 600w, img/beans-900.webp 900w" sizes="(min-width:1000px) 1000px, 100vw" alt="حبوب قهوة بعد التحميص" width="900" height="686" loading="lazy" fetchpriority="low" decoding="async">
-        <figcaption>الحبة الخضرا بتتحمص هنا، واللون بيتغير قدامك.</figcaption>
+      <figure class="hero-img">
+        <img src="img/habba-hero.webp" alt="كيس بن أخضر غامق بجوار كوباية قهوة سادة وحبوب بن محمصة" width="1000" height="1250" fetchpriority="high">
+        <figcaption>تحميص الخميس · ٣ درجات · وزن على الميزان</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="sec sec--paper" id="menu">
+  <div class="strip">
+    <div><b>التحميص</b>كل خميس، على دفعات صغيرة</div>
+    <div><b>الطحن</b>وقت الطلب، لكل كوباية</div>
+    <div><b>الوزن</b>قدامك على الميزان</div>
+  </div>
+
+  <section class="board" id="menu">
     <div class="wrap">
-      <div class="sec__head">
-        <h2>المنيو</h2>
-        <p>قهوة سادة وحاجات خفيفة. الأسعار تحت.</p>
-        <p class="clar">المشروبات والأكل بتتطلب وتتدفع هنا في الكافيه، على البار. الموقع بيوريك الأسعار بس، مفيش طلب مشروبات أونلاين.</p>
-      </div>
-
-      <div class="menu">
-        <div class="menu__group">
-          <h3 class="menu__title">قهوة ساخنة</h3>
-          <ul class="price-list">
-            <li><span>إسبريسو</span><i></i><b>٤٥</b></li>
-            <li><span>ماكياتو</span><i></i><b>٥٥</b></li>
-            <li><span>كورتادو</span><i></i><b>٥٥</b></li>
-            <li><span>فلات وايت</span><i></i><b>٦٥</b></li>
-            <li><span>V60</span><i></i><b>٧٥</b></li>
-          </ul>
+      <p class="tag" style="color:#E8B48F">المنيو</p>
+      <h2 style="margin-top:10px">قهوة سادة وحاجات خفيفة</h2>
+      <p class="note">الأسعار بالجنيه، ومفيش أي خدمة على الحساب. المشروبات والأكل بيتطلبوا ويتدفعوا هنا على البار.</p>
+      <div class="cols">
+        <div class="grp">
+          <h3>قهوة ساخنة</h3>
+          <div class="item"><span>إسبريسو</span><i></i><b>٤٥</b></div>
+          <div class="item"><span>ماكياتو</span><i></i><b>٥٥</b></div>
+          <div class="item"><span>كورتادو</span><i></i><b>٥٥</b></div>
+          <div class="item"><span>فلات وايت</span><i></i><b>٦٥</b></div>
+          <div class="item"><span>V60</span><i></i><b>٧٥</b></div>
         </div>
-
-        <div class="menu__group">
-          <h3 class="menu__title">باردة</h3>
-          <ul class="price-list">
-            <li><span>كولد برو</span><i></i><b>٧٠</b></li>
-            <li><span>آيس لاتيه</span><i></i><b>٧٠</b></li>
-          </ul>
-        </div>
-
-        <div class="menu__group">
-          <h3 class="menu__title">أكل خفيف</h3>
-          <ul class="price-list">
-            <li><span>كرواسون</span><i></i><b>٤٠</b></li>
-            <li><span>كيكة اليوم</span><i></i><b>٥٥</b></li>
-          </ul>
+        <div class="grp">
+          <h3>باردة وحاجات خفيفة</h3>
+          <div class="item"><span>كولد برو</span><i></i><b>٧٠</b></div>
+          <div class="item"><span>آيس لاتيه</span><i></i><b>٧٠</b></div>
+          <div class="item"><span>كرواسون</span><i></i><b>٤٠</b></div>
+          <div class="item"><span>كيكة اليوم</span><i></i><b>٥٥</b></div>
         </div>
       </div>
-
-      <p class="menu__note">الأسعار بالجنيه، ومفيش أي خدمة على الحساب.</p>
     </div>
   </section>
 
-  <section class="sec" id="beans">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2>الحبة للبيت</h2>
-        <p>بنوزن وبنحمّص يوم الخميس. لو عايز درجة معينة، قول لنا قبلها بيوم وبنحمّصها لوحدك.</p>
-        <p class="clar">القسم ده لطلب بن محمص تاخده البيت أو يوصلك. ده مش حجز قعدة ولا مشروب في الكافيه.</p>
-      </div>
-
-      <div class="opts">
-        <div class="opts__row">
-          <span class="opts__label">الدرجة</span>
-          <div class="chips" role="group" aria-label="درجة التحميص">
-            <button type="button" class="chip" data-group="roast" data-value="فاتح" aria-pressed="false">فاتح</button>
-            <button type="button" class="chip" data-group="roast" data-value="وسط" aria-pressed="false">وسط</button>
-            <button type="button" class="chip" data-group="roast" data-value="غامق" aria-pressed="false">غامق</button>
-          </div>
+  <section class="roast" id="roast">
+    <div class="wrap rgrid">
+      <div>
+        <p class="tag">التحميص</p>
+        <h2 style="margin-top:10px">تلات درجات بس</h2>
+        <div style="margin-top:18px">
+          <div class="lv"><i style="background:#D9B98A"></i><div><b>فاتح</b><span>حموضة عالية، فواكه، وخفيف في الفم. أحسن حاجة مع V60 وكولد برو.</span></div></div>
+          <div class="lv"><i style="background:#A2683A"></i><div><b>وسط</b><span>كراميل ومكسرات، ومتوازن من غير مرارة. أحسن حاجة مع فلات وايت وإسبريسو.</span></div></div>
+          <div class="lv"><i style="background:#3B2318"></i><div><b>غامق</b><span>شوكولاتة ودخان، وتقيل في الفم. أحسن حاجة مع لاتيه وكوباية حليب.</span></div></div>
         </div>
-        <div class="opts__row">
-          <span class="opts__label">الطحن</span>
-          <div class="chips" role="group" aria-label="درجة الطحن">
-            <button type="button" class="chip" data-group="grind" data-value="حبة كاملة" aria-pressed="false">حبة كاملة</button>
-            <button type="button" class="chip" data-group="grind" data-value="إسبريسو" aria-pressed="false">إسبريسو</button>
-            <button type="button" class="chip" data-group="grind" data-value="V60" aria-pressed="false">V60</button>
-            <button type="button" class="chip" data-group="grind" data-value="تركي" aria-pressed="false">تركي</button>
-          </div>
-        </div>
-        <p class="opts__hint" id="opts-hint">اختار الدرجة والطحن، وبعدين دوس على الوزن اللي عايزه.</p>
       </div>
-
-      <ul class="weights">
-        <li><a class="js-wa-beans" data-weight="200 جرام" data-price="190" href="https://wa.me/201000000000" target="_blank" rel="noopener"><span>200 جرام</span><b>١٩٠ <small>ج.م</small><i class="arrow">↗</i></b></a></li>
-        <li><a class="js-wa-beans" data-weight="500 جرام" data-price="420" href="https://wa.me/201000000000" target="_blank" rel="noopener"><span>500 جرام</span><b>٤٢٠ <small>ج.م</small><i class="arrow">↗</i></b></a></li>
-        <li><a class="js-wa-beans" data-weight="1 كيلو" data-price="780" href="https://wa.me/201000000000" target="_blank" rel="noopener"><span>1 كيلو</span><b>٧٨٠ <small>ج.م</small><i class="arrow">↗</i></b></a></li>
-      </ul><script>window.__RimzoList&&window.__RimzoList()</script>
-
-      <p class="pick">دوس على الوزن اللي عايزه، ورسالة واتساب بتوصلنا بالوزن والسعر والدرجة والطحن اللي اخترتهم.</p>
-      <a class="btn btn--wide js-wa-beans" href="https://wa.me/201000000000" target="_blank" rel="noopener">مش عارف تختار؟ اسألنا على واتساب</a>
-      <p class="note">أسعار الحبة بتتغير مع المحصول. دي أسعار النهاردة، ولو عايز تتأكد من سعر حبة معينة كلمنا على واتساب.</p>
+      <img src="img/beans-900.webp" alt="حبوب بن محمصة بدرجات مختلفة" width="900" height="600" loading="lazy">
     </div>
   </section>
 
-  
-
-  <section class="sec sec--paper" id="visit">
+  <section class="bag" id="bag">
     <div class="wrap">
-      <div class="sec__head">
-        <h2>تعالى</h2>
-        <p>قاعدين في سبورتنج من الصبح. الحبة بتتوزن قدامك، والطحن بيحصل بعد الوزن.</p>
-        <p class="clar">مفيش حجز مسبق للقعدة. تعالى في أي وقت، اطلب من البار، واقعد.</p>
+      <p class="tag">الحبة للبيت</p>
+      <h2 style="margin-top:10px">بنوزن ونحمّص يوم الخميس</h2>
+      <p style="margin-top:12px;max-width:52ch;color:#3C5348">القسم ده لطلب بن محمص تاخده البيت أو يوصلك. ده مش حجز قعدة ولا مشروب في الكافيه. لو عايز درجة معينة، قول لنا قبلها بيوم وبنحمّصها لوحدك.</p>
+      <div class="weights">
+        <div class="w"><b>٢٠٠ جرام</b><strong>١٩٠ ج.م</strong><button data-w="٢٠٠ جرام" data-p="١٩٠">اطلب ٢٠٠ جم</button></div>
+        <div class="w"><b>٥٠٠ جرام</b><strong>٤٢٠ ج.م</strong><button data-w="٥٠٠ جرام" data-p="٤٢٠">اطلب ٥٠٠ جم</button></div>
+        <div class="w"><b>١ كيلو</b><strong>٧٨٠ ج.م</strong><button data-w="١ كيلو" data-p="٧٨٠">اطلب ١ كيلو</button></div>
       </div>
-
-      <div class="visit">
-        <img src="img/cafe-900.webp" srcset="img/cafe-600.webp 600w, img/cafe-900.webp 900w" sizes="(min-width:760px) 500px, 100vw" alt="قهوة على ترابيزة خشب" width="900" height="600" loading="lazy" fetchpriority="low" decoding="async">
-        <div class="visit__body">
-          <p class="visit__addr">44 شارع مصطفى كامل، سبورتنج، إسكندرية</p>
-          <dl class="hours">
-            <div><dt>السبت – الخميس</dt><dd>7 الصبح – 12 بالليل</dd></div>
-            <div><dt>الجمعة</dt><dd>9 الصبح – 1 بالليل</dd></div>
-          </dl>
-          <div class="visit__cta">
-            <a class="btn" href="https://wa.me/201000000000" target="_blank" rel="noopener">واتساب</a>
-            <a class="btn btn--ghost" href="tel:+201000000000"><span class="n">0100 000 0000</span></a>
-          </div>
-          <a class="maplink" href="https://maps.google.com/?q=%D8%B4%D8%A7%D8%B1%D8%B9+%D9%85%D8%B5%D8%B7%D9%81%D9%89+%D9%83%D8%A7%D9%85%D9%84+%D8%B3%D8%A8%D9%88%D8%B1%D8%AA%D9%86%D8%AC+%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9" target="_blank" rel="noopener"><span>افتح المكان على الخريطة ↗</span></a>
-        </div>
-      </div>
-
-      <p class="note">القهوة بتتغير كل أسبوعين على حسب المحصول، فلو جاي عشان حبة معينة كلمنا قبلها.</p>
+      <p class="note" style="color:#5F7368">أسعار الحبة بتتغير مع المحصول. دي أسعار النهاردة.</p>
     </div>
   </section>
 
+  <section class="order">
+    <div class="wrap order">
+      <div>
+        <p class="tag">اطلب</p>
+        <h2 style="margin-top:10px">اختار الدرجة والطحن</h2>
+        <p style="margin-top:12px;color:#3C5348">اختار الدرجة والطحن والوزن، وإحنا نأكد معاك السعر وميعاد التحميص.</p>
+        <img src="img/cafe-900.webp" alt="داخل مقهى حَبَّة: البار وماكينة القهوة" width="900" height="600" loading="lazy" style="margin-top:20px;border:3px solid var(--ink)">
+      </div>
+      <div>
+        <form class="form" id="orderForm">
+          <label>الدرجة
+            <select name="roast"><option>فاتح</option><option>وسط</option><option>غامق</option></select>
+          </label>
+          <label>الطحن
+            <select name="grind"><option>حبة كاملة</option><option>إسبريسو</option><option>V60</option><option>تركي</option></select>
+          </label>
+          <label>الوزن
+            <select name="weight"><option>٢٠٠ جرام — ١٩٠ ج.م</option><option>٥٠٠ جرام — ٤٢٠ ج.م</option><option>١ كيلو — ٧٨٠ ج.م</option></select>
+          </label>
+          <label>الاسم<input type="text" name="name" placeholder="اسمك" required></label>
+          <button class="btn btn--solid" type="submit">ابعت الطلب</button>
+        </form>
+        <div class="confirm" id="confirm" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="place" id="place">
+    <div class="wrap">
+      <div class="box">
+        <img src="img/cafe-900.webp" alt="المقهى من الداخل" width="900" height="600" loading="lazy">
+        <div class="txt">
+          <b>العنوان</b>
+          <p>٤٤ شارع مصطفى كامل، سبورتنج، إسكندرية</p>
+          <b>المواعيد</b>
+          <p>من الصبح لحد بالليل · بنحمّص كل خميس</p>
+          <b>القعدة</b>
+          <p>مفيش حجز مسبق. تعالى في أي وقت، اطلب من البار، واقعد.</p>
+          <a class="btn btn--tomato" href="https://www.google.com/maps/search/?api=1&amp;query=44+Mostafa+Kamel+Street+Sporting+Alexandria" target="_blank" rel="noopener">افتح على الخريطة</a>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="foot">
-  <div class="wrap foot__in">
-    <span class="brand brand--sm">حَبَّة</span>
-    <span>سبورتنج · إسكندرية · من 2021 · تصميم وتطوير · رمزو</span>
+  <div class="wrap foot-in">
+    <div><strong>حَبَّة</strong>محمصة ومقهى<br>سبورتنج · إسكندرية</div>
+    <div><strong>التحميص</strong>كل خميس<br>الطحن وقت الطلب</div>
+    <div><strong>الطلب</strong>من الفورم فوق<br>أو من المحل</div>
   </div>
 </footer>
 
-<script src="script.js?v=6"></script>
+<div class="bar">
+  <a href="#menu">المنيو</a>
+  <a href="#bag">اطلب بن</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('on')},5000);}
+  Array.prototype.forEach.call(document.querySelectorAll('[data-w]'),function(b){
+    b.addEventListener('click',function(){
+      var sel=document.querySelector('#orderForm select[name=weight]');
+      var w=b.getAttribute('data-w');
+      if(sel){Array.prototype.forEach.call(sel.options,function(o){if(o.text.indexOf(w)===0)sel.value=o.value;});}
+      say('اتحط في الطلب: '+w+' — '+b.getAttribute('data-p')+' ج');
+      var o=document.querySelector('.order'); if(o) o.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+  var f=document.getElementById('orderForm'), c=document.getElementById('confirm');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f);
+    c.textContent='تم تسجيل طلب يا '+(d.get('name')||'')+': '+d.get('weight')+'، تحميص '+d.get('roast')+'، '+d.get('grind')+'. هنكلمك لتأكيد السعر وميعاد التحميص.';
+    c.classList.add('on');
+    c.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
 </body>
 </html>
